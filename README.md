@@ -19,12 +19,12 @@
 
 ```text
 ┌──────────────────────────────────────────────────────────────┐
-│  SYSTEM IDENTITY                                      [OK]    │
+│  SYSTEM IDENTITY                                      [OK]   │
 ├──────────────────────────────────────────────────────────────┤
 │                                                              │
 │  USER       : Emmanuel S.                                    │
 │  ROLE       : Integrated MCA Student / Developer             │
-│  ENVIRONMENT: Web / Systems / Security                        │
+│  ENVIRONMENT: Web / Systems / Security                       │
 │  MINDSET    : Explore -> Understand -> Experiment -> Build   │
 │                                                              │
 │  STATUS     : Always learning                                │
