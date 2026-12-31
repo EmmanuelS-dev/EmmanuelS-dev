@@ -27,20 +27,9 @@ ENVIRONMENT    : Web / Systems / Graphics / Cybersecurity
 CURRENT STATUS : ONLINE
 ```
 
-<table>
-<tr>
-<td width="58%" valign="middle">
-
 <img src="assets/hero/terminal.gif" width="100%" alt="Animated terminal session loading Emmanuel's profile and interests"/>
 
-</td>
-<td width="42%" valign="middle" align="center">
-
 <img src="assets/identity/digital-avatar.gif" width="100%" alt="Animated abstract digital identity avatar"/>
-
-</td>
-</tr>
-</table>
 
 <img src="assets/separators/data-transfer.gif" width="100%" alt="Animated data-transfer separator"/>
 
