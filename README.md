@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/hero/matrix-rain.gif" width="100%" alt="Animated green matrix data stream and digital scanline"/>
+<img src="assets/hero/matrix-rain.gif" width="150%" alt="Animated green matrix data stream and digital scanline"/>
 
-<img src="assets/hero/identity.gif" width="100%" alt="Animated identity reveal for Emmanuel S., Developer, Builder, Explorer"/>
+<img src="assets/hero/identity.gif" width="100%" alt="Animated identity reveal for Emmanuel S, Developer, Builder, Explorer"/>
 
 </div>
 
